@@ -1,6 +1,7 @@
 ## 👋 Hi there, I'm Tijana
 
 🎓 Graduated in Computer Science and Software Engineering from the Faculty of Electrical Engineering, University of Banja Luka.
+
 💻 Interested in software development, with a focus on web and backend technologies.
 
 🛠️ Technologies and tools I have worked with:
