@@ -4,13 +4,13 @@
 💻 Interested in software development, with a focus on web and backend technologies.
 
 🛠️ Technologies and tools I have worked with:
-•	Programming Languages: C, C++, C#, Java, JavaScript
-•	Web Technologies: HTML, CSS
-•	Frontend Technologies: Angular, Flutter
-•	Backend Technologies: Spring Boot, Express.js
-•	Databases: MySQL, PostgreSQL
-•	Version Control & Collaboration Tools: Git, GitHub, Azure DevOps
-•	DevOps & Cloud: Docker, Kubernetes
+- Programming Languages: C, C++, C#, Java, JavaScript
+- Web Technologies: HTML, CSS
+- Frontend Technologies: Angular, Flutter
+- Backend Technologies: Spring Boot, Express.js
+- Databases: MySQL, PostgreSQL
+- Version Control & Collaboration Tools: Git, GitHub, Azure DevOps
+- DevOps & Cloud: Docker, Kubernetes
 
 
 📫 How to reach me: tijana.njenjicc@gmail.com
